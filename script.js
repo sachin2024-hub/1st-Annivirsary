@@ -11,18 +11,18 @@ const TEXT = {
 
 // Message under each photo (photos/1.png ... photos/12.png). Write as much as you want.
 const NOTES = [
-  "Write your message for photo 1 here.",
-  "Write your message for photo 2 here.",
-  "Write your message for photo 3 here.",
-  "Write your message for photo 4 here.",
-  "Write your message for photo 5 here.",
-  "Write your message for photo 6 here.",
-  "Write your message for photo 7 here.",
-  "Write your message for photo 8 here.",
-  "Write your message for photo 9 here.",
-  "Write your message for photo 10 here.",
-  "Write your message for photo 11 here.",
-  "Write your message for photo 12 here."
+  "Hi palangga ko happy annivirsary palangga ko, gusto lang nako e ingon sa imoha palangga ko na mahal taka kaayu ug dili taka kaya ilisan palangga ko, ikaw ra gyud akong babae na specail sa ako a",
+  "Kabalo baka palangga ko na, ma hadlok ko ma wala ka then wala ko kabalo palangga nganong loveeeeeee... kaayu taka palangga ko promise",
+  "gustong gusto gyud nako langga ikaw akong mapagasawa palangga ko awa ohh ka gwapa",
+  "Palangga ko thank you sa imong kabuotan sa ako a palangga ko binsan maldito ko palangga no imo gihapon kung gi higugma",
+  "binsan ni abot ang pila ka months palangga ko na dili nako ma sabot or na feel nimo na wala koy gana sa imoha wala ka ni give up sa akong basatan",
+  "and gi love gyud ko nimo na ako gyud palangga ko thank you palangga ko for make me confortable palangga ko",
+  "You know palangga no mag overthink man gyud ko pero wala kay sawa sa akoa ug pasabot sa a ako a palangga ko and i like that you basatan palangga ko",
+  "kabalo baka palangga ko na, hadlok ko kaayu ma wala ka? kay wala koy makita na babae na para sa imoha palangga",
+  "na boutan palangga ko gwapa palangga ko, iloveeee you kaayu gyudd sa tibook kung kasing kasing palangga ko",
+  "Thank you sa imong ka masinabtanon palangga ko ug sa kusog mo lambing palangga ko maong ma hadlok ko palangga ko ma wala ka sa ako a kay dili na gyud ko ka kita sama sa imoha palangga ko",
+  "I hope palangga ko dili ko nimo ilisan palangga ko, bisan ingon ani ko dili ko ma sabot ug maldito ko palangga ko mahalllllllllll...... kaayu taka palangga ko sa tibook kalibutan every universe",
+  "Kabalo ka palangga ko, kung ma wala ta aning kalibutana palangga ko ug ma buhi ta ug balik? ikaw gihapon ang akong pili on palangga ko\n\nHAPPY ANNIVERSARY PALANGGA KO❤️"
 ];
 
 /* =========================================================
