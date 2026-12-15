@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe9f1"/>
+      <stop offset="0.55" stop-color="#fff4ea"/>
+      <stop offset="1" stop-color="#e3f3dc"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.8" cy="0.05" r="0.7">
+      <stop offset="0" stop-color="#fff8c9" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#fff8c9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="iris" cx="0.5" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#b98353"/>
+      <stop offset="0.6" stop-color="#6b4326"/>
+      <stop offset="1" stop-color="#3a2212"/>
+    </radialGradient>
+    <radialGradient id="blush" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff8fa8" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ff8fa8" stop-opacity="0"/>
+    </radialGradient>
+    <g id="blossom">
+      <g fill="#fff" stroke="#f4a9c0" stroke-width="2">
+        <ellipse cx="0" cy="-17" rx="11" ry="16"/>
+        <ellipse cx="0" cy="-17" rx="11" ry="16" transform="rotate(72)"/>
+        <ellipse cx="0" cy="-17" rx="11" ry="16" transform="rotate(144)"/>
+        <ellipse cx="0" cy="-17" rx="11" ry="16" transform="rotate(216)"/>
+        <ellipse cx="0" cy="-17" rx="11" ry="16" transform="rotate(288)"/>
+      </g>
+      <circle r="6" fill="#ffd966"/>
+    </g>
+    <g id="pink">
+      <g fill="#ffc2d6" stroke="#f08fb0" stroke-width="2">
+        <ellipse cx="0" cy="-17" rx="11" ry="16"/>
+        <ellipse cx="0" cy="-17" rx="11" ry="16" transform="rotate(72)"/>
+        <ellipse cx="0" cy="-17" rx="11" ry="16" transform="rotate(144)"/>
+        <ellipse cx="0" cy="-17" rx="11" ry="16" transform="rotate(216)"/>
+        <ellipse cx="0" cy="-17" rx="11" ry="16" transform="rotate(288)"/>
+      </g>
+      <circle r="6" fill="#fff3a8"/>
+    </g>
+    <g id="petal"><path d="M0 0 C8 -8 18 -4 16 6 C10 12 2 8 0 0Z" fill="#ffc9da"/></g>
+    <g id="hand" stroke="#4a3a52" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <ellipse cx="0" cy="0" rx="34" ry="26" fill="#f1c6a2"/>
+      <ellipse cx="-24" cy="-26" rx="8" ry="14" fill="#f1c6a2" transform="rotate(-18 -24 -26)"/>
+      <ellipse cx="-8" cy="-31" rx="8" ry="15" fill="#f1c6a2"/>
+      <ellipse cx="9" cy="-31" rx="8" ry="15" fill="#f1c6a2"/>
+      <ellipse cx="25" cy="-26" rx="8" ry="14" fill="#f1c6a2" transform="rotate(18 25 -26)"/>
+      <ellipse cx="0" cy="-2" rx="30" ry="22" fill="#f1c6a2" stroke="none"/>
+      <path d="M-14 6 Q0 14 14 6" fill="none" stroke="#e0a37f" stroke-width="3"/>
+    </g>
+    <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34508f"/><stop offset="1" stop-color="#1c2c5c"/></linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fcdcc2"/><stop offset="1" stop-color="#f1b58b"/></linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3a29"/><stop offset="1" stop-color="#2b1a11"/></linearGradient>
+    <clipPath id="eyeL"><path d="M320 350 Q350 320 380 350 Q350 368 320 350Z"/></clipPath>
+    <clipPath id="eyeR"><path d="M420 350 Q450 320 480 350 Q450 368 420 350Z"/></clipPath>
+  </defs>
+
+  <!-- background -->
+  <rect width="800" height="1200" fill="url(#bg)"/>
+  <rect width="800" height="1200" fill="url(#sun)"/>
+
+  <!-- bokeh -->
+  <g fill="#fff" opacity="0.55">
+    <circle cx="90" cy="420" r="38"/><circle cx="710" cy="470" r="30"/>
+    <circle cx="140" cy="560" r="22"/><circle cx="650" cy="330" r="24"/>
+    <circle cx="60" cy="250" r="18"/><circle cx="745" cy="640" r="26"/>
+  </g>
+  <g fill="#ffd3e2" opacity="0.5">
+    <circle cx="110" cy="330" r="26"/><circle cx="700" cy="560" r="34"/>
+    <circle cx="40" cy="700" r="30"/>
+  </g>
+
+  <!-- upper blossom clusters -->
+  <g fill="none" stroke="#a9d49a" stroke-width="5" stroke-linecap="round">
+    <path d="M0 150 Q80 120 150 60"/><path d="M800 120 Q710 110 640 40"/>
+  </g>
+  <g fill="#bfe3ae">
+    <ellipse cx="60" cy="140" rx="18" ry="8" transform="rotate(-25 60 140)"/>
+    <ellipse cx="110" cy="100" rx="18" ry="8" transform="rotate(-40 110 100)"/>
+    <ellipse cx="740" cy="110" rx="18" ry="8" transform="rotate(25 740 110)"/>
+    <ellipse cx="690" cy="75" rx="18" ry="8" transform="rotate(40 690 75)"/>
+  </g>
+  <use href="#pink" transform="translate(40 60) scale(1.5)"/>
+  <use href="#blossom" transform="translate(120 40) scale(1.2)"/>
+  <use href="#pink" transform="translate(170 110) scale(1)"/>
+  <use href="#blossom" transform="translate(30 190) scale(1)"/>
+  <use href="#blossom" transform="translate(760 50) scale(1.5)"/>
+  <use href="#pink" transform="translate(690 40) scale(1.2)"/>
+  <use href="#blossom" transform="translate(640 110) scale(0.9)"/>
+  <use href="#pink" transform="translate(770 190) scale(1)"/>
+  <use href="#pink" transform="translate(40 330) scale(0.8)"/>
+  <use href="#blossom" transform="translate(765 360) scale(0.8)"/>
+
+  <!-- soft garden floor -->
+  <ellipse cx="400" cy="1000" rx="520" ry="220" fill="#d8efcf" opacity="0.7"/>
+  <ellipse cx="400" cy="1150" rx="560" ry="160" fill="#f9d5e3" opacity="0.6"/>
+  <ellipse cx="400" cy="985" rx="150" ry="22" fill="#9bbf90" opacity="0.35"/>
+
+  <!-- falling petals -->
+  <g opacity="0.9">
+    <use href="#petal" transform="translate(120 480) rotate(20)"/>
+    <use href="#petal" transform="translate(660 420) rotate(-30) scale(1.2)"/>
+    <use href="#petal" transform="translate(90 800) rotate(50)"/>
+    <use href="#petal" transform="translate(700 820) rotate(-10) scale(1.3)"/>
+    <use href="#petal" transform="translate(220 900) rotate(80) scale(0.9)"/>
+    <use href="#petal" transform="translate(590 940) rotate(120)"/>
+    <use href="#petal" transform="translate(300 1060) rotate(10)"/>
+    <use href="#petal" transform="translate(520 1100) rotate(-60) scale(1.1)"/>
+    <use href="#petal" transform="translate(160 640) rotate(-40) scale(0.8)"/>
+    <use href="#petal" transform="translate(640 700) rotate(70) scale(0.9)"/>
+  </g>
+  <!-- sparkles -->
+  <g fill="#fff6b8" stroke="#ffd966" stroke-width="2">
+    <path d="M600 200 l6 18 18 6 -18 6 -6 18 -6 -18 -18 -6 18 -6z"/>
+    <path d="M190 260 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z"/>
+    <path d="M700 700 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z"/>
+    <path d="M100 900 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z"/>
+    <path d="M610 1050 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z"/>
+  </g>
+
+
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- torso -->
+    <path d="M140 650 Q150 560 270 546 L530 546 Q650 560 660 650 L676 1200 L124 1200Z" fill="url(#suit)"/>
+    <!-- arms holding bouquet -->
+    <path d="M165 640 Q120 740 138 800 L225 805" fill="none" stroke="#243a78" stroke-width="84"/>
+    <path d="M635 640 Q680 740 662 800 L575 805" fill="none" stroke="#243a78" stroke-width="84"/>
+    <path d="M165 640 Q120 740 138 800 L225 805" fill="none" stroke="#3a58a0" stroke-width="10" opacity=".35" transform="translate(-22 -6)"/>
+    <ellipse cx="238" cy="802" rx="30" ry="38" fill="#fff" transform="rotate(-8 238 802)"/>
+    <ellipse cx="562" cy="802" rx="30" ry="38" fill="#fff" transform="rotate(8 562 802)"/>
+    <g fill="url(#skin)" stroke="#dca07a" stroke-width="2.5">
+      <ellipse cx="262" cy="800" rx="30" ry="34"/><ellipse cx="538" cy="800" rx="30" ry="34"/>
+      <ellipse cx="282" cy="780" rx="12" ry="18"/><ellipse cx="288" cy="802" rx="12" ry="17"/><ellipse cx="284" cy="824" rx="11" ry="15"/>
+      <ellipse cx="518" cy="780" rx="12" ry="18"/><ellipse cx="512" cy="802" rx="12" ry="17"/><ellipse cx="516" cy="824" rx="11" ry="15"/>
+    </g>
+    <!-- lapels, shirt, tie -->
+    <path d="M272 548 L362 542 L402 730 L322 770 L246 640Z" fill="#1b2a58"/>
+    <path d="M528 548 L438 542 L398 730 L478 770 L554 640Z" fill="#1b2a58"/>
+    <path d="M356 540 L400 704 L444 540Z" fill="#fff"/>
+    <path d="M345 534 L400 618 L368 560Z M455 534 L400 618 L432 560Z" fill="#f1f1f6" stroke="#cfd2e0" stroke-width="2"/>
+    <path d="M386 606 L414 606 L408 630 L392 630Z" fill="#8c1f3a"/>
+    <path d="M391 630 L409 630 L422 790 L400 818 L378 790Z" fill="#9b2443"/>
+    <path d="M395 636 L400 700" stroke="#c4506c" stroke-width="3" opacity=".6"/>
+    <!-- neck -->
+    <path d="M362 470 L362 548 Q400 590 438 548 L438 470Z" fill="#f0b78e"/>
+    <path d="M362 500 Q400 540 438 500 L438 470 L362 470Z" fill="#d9996f" opacity=".5"/>
+  </g>
+
+  <!-- hair back -->
+  <path d="M258 372 C232 215 318 122 412 122 C508 122 572 210 542 372 C530 330 520 300 500 285 L300 285 C282 300 270 330 258 372Z" fill="#17171f"/>
+
+  <!-- ears -->
+  <g fill="url(#skin)" stroke="#dca07a" stroke-width="2">
+    <ellipse cx="274" cy="372" rx="17" ry="27"/><ellipse cx="526" cy="372" rx="17" ry="27"/>
+  </g>
+  <ellipse cx="274" cy="374" rx="7" ry="14" fill="#f0a98a" opacity=".6"/><ellipse cx="526" cy="374" rx="7" ry="14" fill="#f0a98a" opacity=".6"/>
+
+  <!-- face -->
+  <path d="M272 345 C272 255 330 212 400 212 C470 212 528 255 528 345 C528 430 470 492 400 492 C330 492 272 430 272 345Z" fill="url(#skin)" stroke="#e3ac86" stroke-width="2"/>
+  <ellipse cx="338" cy="428" rx="24" ry="13" fill="#ff9b8a" opacity=".28"/>
+  <ellipse cx="462" cy="428" rx="24" ry="13" fill="#ff9b8a" opacity=".28"/>
+
+  <!-- wavy swept hair (black) -->
+  <path d="M262 372 C238 232 306 128 410 126 C500 124 566 196 538 372 C536 322 522 280 498 252 C470 280 420 282 382 250 C352 268 318 290 292 316 C276 334 268 352 262 372Z" fill="#17171f"/>
+  <path d="M292 236 C296 176 356 126 430 134 C496 142 540 188 530 252 C512 212 470 188 420 196 C376 204 330 216 292 236Z" fill="#17171f"/>
+  <path d="M322 208 C350 156 410 132 466 150" fill="none" stroke="#4a4a5c" stroke-width="7" stroke-linecap="round" opacity=".85"/>
+  <path d="M356 236 C392 214 440 214 478 240" fill="none" stroke="#3a3a48" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+  <path d="M290 262 C304 232 330 214 360 206" fill="none" stroke="#3a3a48" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <path d="M470 160 C510 172 530 206 530 246" fill="none" stroke="#4a4a5c" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+
+  <!-- eyebrows -->
+  <path d="M322 328 Q350 314 380 326" fill="none" stroke="#17171f" stroke-width="8" stroke-linecap="round"/>
+  <path d="M420 326 Q450 314 478 328" fill="none" stroke="#17171f" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- big round eyes -->
+  <g>
+    <circle cx="350" cy="372" r="25" fill="#fff"/><circle cx="450" cy="372" r="25" fill="#fff"/>
+    <circle cx="350" cy="374" r="22" fill="#8a5224"/><circle cx="450" cy="374" r="22" fill="#8a5224"/>
+    <path d="M330 384 Q350 398 370 384 Q350 392 330 384Z M430 384 Q450 398 470 384 Q450 392 430 384Z" fill="#d79a52"/>
+    <circle cx="350" cy="372" r="12" fill="#1a0e06"/><circle cx="450" cy="372" r="12" fill="#1a0e06"/>
+    <circle cx="358" cy="363" r="7.5" fill="#fff"/><circle cx="458" cy="363" r="7.5" fill="#fff"/>
+    <circle cx="341" cy="383" r="3.5" fill="#fff" opacity=".9"/><circle cx="441" cy="383" r="3.5" fill="#fff" opacity=".9"/>
+    <path d="M326 366 Q350 344 374 366 M426 366 Q450 344 474 366" fill="none" stroke="#17171f" stroke-width="3.5" stroke-linecap="round" opacity=".55"/>
+  </g>
+
+  <!-- tiny nose & smile -->
+  <path d="M392 410 Q400 416 408 410" fill="none" stroke="#d9906a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M370 444 Q400 466 430 444" fill="none" stroke="#a05a48" stroke-width="5.5" stroke-linecap="round"/>
+</svg>
