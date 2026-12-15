@@ -11,18 +11,18 @@ const TEXT = {
 
 // Message under each photo (photos/1.png ... photos/12.png). Write as much as you want.
 const NOTES = [
-  "Hi palangga ko happy annivirsary palangga ko, gusto lang nako e ingon sa imoha palangga ko na mahal taka kaayu ug dili taka kaya ilisan palangga ko, ikaw ra gyud akong babae na specail sa ako a",
-  "Kabalo baka palangga ko na, ma hadlok ko ma wala ka then wala ko kabalo palangga nganong loveeeeeee... kaayu taka palangga ko promise",
-  "gustong gusto gyud nako langga ikaw akong mapagasawa palangga ko awa ohh ka gwapa",
-  "Palangga ko thank you sa imong kabuotan sa ako a palangga ko binsan maldito ko palangga no imo gihapon kung gi higugma",
-  "binsan ni abot ang pila ka months palangga ko na dili nako ma sabot or na feel nimo na wala koy gana sa imoha wala ka ni give up sa akong basatan",
-  "and gi love gyud ko nimo na ako gyud palangga ko thank you palangga ko for make me confortable palangga ko",
-  "You know palangga no mag overthink man gyud ko pero wala kay sawa sa akoa ug pasabot sa a ako a palangga ko and i like that you basatan palangga ko",
-  "kabalo baka palangga ko na, hadlok ko kaayu ma wala ka? kay wala koy makita na babae na para sa imoha palangga",
-  "na boutan palangga ko gwapa palangga ko, iloveeee you kaayu gyudd sa tibook kung kasing kasing palangga ko",
-  "Thank you sa imong ka masinabtanon palangga ko ug sa kusog mo lambing palangga ko maong ma hadlok ko palangga ko ma wala ka sa ako a kay dili na gyud ko ka kita sama sa imoha palangga ko",
-  "I hope palangga ko dili ko nimo ilisan palangga ko, bisan ingon ani ko dili ko ma sabot ug maldito ko palangga ko mahalllllllllll...... kaayu taka palangga ko sa tibook kalibutan every universe",
-  "Kabalo ka palangga ko, kung ma wala ta aning kalibutana palangga ko ug ma buhi ta ug balik? ikaw gihapon ang akong pili on palangga ko\n\nHAPPY ANNIVERSARY PALANGGA KO❤️"
+  "Hi palangga ko happy annivirsary palangga ko, gusto lang nako e ingon sa imoha palangga ko na mahal taka kaayu ug dili taka kaya ilisan palangga ko, ikaw ra gyud akong babae na specail sa ako a\n\nHi my love, happy anniversary my love. I just want to tell you that I love you so much, my love, and I could never replace you. You're the only special woman in my life.",
+  "Kabalo baka palangga ko na, ma hadlok ko ma wala ka then wala ko kabalo palangga nganong loveeeeeee... kaayu taka palangga ko promise\n\nYou know, my love, I'm scared of losing you, and I don't know why, my love, but I love you soooo much, I promise.",
+  "gustong gusto gyud nako langga ikaw akong mapagasawa palangga ko awa ohh ka gwapa\n\nI really, really want you to be my wife, my love. Oh, you're so beautiful.",
+  "Palangga ko thank you sa imong kabuotan sa ako a palangga ko binsan maldito ko palangga no imo gihapon kung gi higugma\n\nMy love, thank you for your kindness to me, my love. Even when I'm naughty, you still love me.",
+  "binsan ni abot ang pila ka months palangga ko na dili nako ma sabot or na feel nimo na wala koy gana sa imoha wala ka ni give up sa akong basatan\n\nEven after so many months, my love, when I couldn't understand or you felt I had no feelings for you, you never gave up on my rough ways.",
+  "and gi love gyud ko nimo na ako gyud palangga ko thank you palangga ko for make me confortable palangga ko\n\nAnd you really love me, my love. Thank you, my love, for making me feel comfortable.",
+  "You know palangga no mag overthink man gyud ko pero wala kay sawa sa akoa ug pasabot sa a ako a palangga ko and i like that you basatan palangga ko\n\nYou know, my love, I really do overthink, but you never get tired of me and you help me understand, my love. And I like that you're so feisty, my love.",
+  "kabalo baka palangga ko na, hadlok ko kaayu ma wala ka? kay wala koy makita na babae na para sa imoha palangga\n\nYou know, my love, I'm so scared of losing you, because I can't see any other woman who is right for you, my love.",
+  "na boutan palangga ko gwapa palangga ko, iloveeee you kaayu gyudd sa tibook kung kasing kasing palangga ko\n\nYou're so kind, beautiful, my love. I love you soooo much, with my whole heart, my love.",
+  "Thank you sa imong ka masinabtanon palangga ko ug sa kusog mo lambing palangga ko maong ma hadlok ko palangga ko ma wala ka sa ako a kay dili na gyud ko ka kita sama sa imoha palangga ko\n\nThank you for being so understanding, my love, and for being so sweet and affectionate, my love. That's why I'm scared of losing you, because I'll never find anyone like you, my love.",
+  "I hope palangga ko dili ko nimo ilisan palangga ko, bisan ingon ani ko dili ko ma sabot ug maldito ko palangga ko mahalllllllllll...... kaayu taka palangga ko sa tibook kalibutan every universe\n\nI hope you never replace me, my love. Even though I'm like this, and I don't understand things and I'm naughty, my love, I love you soooo much in the whole world, in every universe.",
+  "Kabalo ka palangga ko, kung ma wala ta aning kalibutana palangga ko ug ma buhi ta ug balik? ikaw gihapon ang akong pili on palangga ko\n\nYou know, my love, if this world ends and we get to live again? You're still the one I would choose, my love.\n\nHAPPY ANNIVERSARY PALANGGA KO❤️ / HAPPY ANNIVERSARY MY LOVE ❤️"
 ];
 
 /* =========================================================
