@@ -100,6 +100,7 @@ figcaption{text-align:center;font-family:"Dancing Script",cursive;font-size:1.45
 .back{display:block;width:calc(100% - 12px);margin:12px 6px 0;padding:13px;border:0;border-radius:99px;background:linear-gradient(90deg,#ff8fb3,#ff5c8d);
   color:#fff;font:700 1.05rem "Quicksand",sans-serif;cursor:pointer;box-shadow:0 6px 16px rgba(255,92,141,.4)}
 .back:active{transform:scale(.97)}
+.export{display:block;margin:8px auto 0;padding:6px 12px;border:0;background:none;color:#cf86a4;font:500 .72rem "Quicksand",sans-serif;text-decoration:underline;cursor:pointer}
 
 
 /* cute, easy-on-the-eyes note */

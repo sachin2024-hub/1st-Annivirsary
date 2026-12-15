@@ -116,6 +116,20 @@ $("note").addEventListener("input", () => {
   localStorage.setItem("anniv-note-" + cur, $("note").textContent);
 });
 $("back").addEventListener("click", close);
+// Copy every note (saved edits + defaults) as code, to paste into NOTES above so it's permanent.
+$("export").addEventListener("click", async () => {
+  const lines = NOTES.map((d, i) => {
+    const s = localStorage.getItem("anniv-note-" + i);
+    return "  " + JSON.stringify(s !== null ? s : d);
+  });
+  const code = "const NOTES = [\n" + lines.join(",\n") + "\n];";
+  try {
+    await navigator.clipboard.writeText(code);
+    $("export").textContent = "✅ Na-copy na! I-paste sa Claude";
+  } catch (_) {
+    window.prompt("Copy (Ctrl+C) ug i-paste sa Claude:", code);
+  }
+});
 $("prev").addEventListener("click", () => show(cur - 1));
 $("next").addEventListener("click", () => show(cur + 1));
 document.addEventListener("keydown", (e) => {
